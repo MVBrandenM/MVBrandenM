@@ -1,6 +1,6 @@
 # Branden Maurin
 
-![Branden Maurin. Defense tech business development, strategic partnerships, and founder-led growth.](assets/profile-banner.svg)
+![Classical columns and a domed building](assets/1783443121858.jpeg)
 
 [![Connect on LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/brandenmaurin/) [![Email Branden](https://img.shields.io/badge/Email-Get_in_touch-AE5E23?style=flat-square)](mailto:branden@maurinventures.com) [![Read Per Aspera](https://img.shields.io/badge/Per_Aspera-Read_the_work-173648?style=flat-square)](https://peraspera.us/)
 
